@@ -138,23 +138,27 @@
 					</div>
 				</div>
 				<div class="col-lg-8" data-aos="fade-up" data-aos-delay="200">
-					<form action="#">
+					<form name="iletisim" method="post" data-almila-form autocomplete="on">
 						<div class="row">
 							<div class="col-6 mb-3">
-								<input type="text" class="form-control" placeholder="Adınız Soyadınız">
+								<input type="text" name="ad-soyad" class="form-control" placeholder="Adınız Soyadınız" autocomplete="name" required>
 							</div>
 							<div class="col-6 mb-3">
-								<input type="email" class="form-control" placeholder="Mail Adresiniz">
+								<input type="email" name="eposta" class="form-control" placeholder="Mail Adresiniz" autocomplete="email" required>
 							</div>
 							<div class="col-12 mb-3">
-								<input type="text" class="form-control" placeholder="Konu">
+								<input type="text" name="konu" class="form-control" placeholder="Konu">
 							</div>
 							<div class="col-12 mb-3">
-								<textarea style="resize: none;" name="" id="" cols="30" rows="7" class="form-control" placeholder="Mesajınız"></textarea>
+								<textarea style="resize: none;" name="mesaj" cols="30" rows="7" class="form-control" placeholder="Mesajınız" required></textarea>
 							</div>
 
+							<input type="text" name="bot-field" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
 							<div style="display: flex; align-items: center; justify-content: end;" class="col-12">
 								<input type="submit" value="Mesajı Gönder" class="btn btn-primary">
+							</div>
+							<div class="col-12">
+								<p class="form-status mt-3 mb-0" role="status" aria-live="polite" style="display:none"></p>
 							</div>
 						</div>
 					</form>
@@ -228,6 +232,7 @@
 		<script src="js/flatpickr.js"></script>
 		<script src="js/glightbox.min.js"></script>
 		<script src="js/custom.js"></script>
+		<script src="js/forms.js"></script>
 		<script src="https://api.convotify.com/sdk/v2/loader.js" data-install="inst_4d9kJistoJ9CPDjC1HoTyQ" async></script>
 	</div>
 	</div>
